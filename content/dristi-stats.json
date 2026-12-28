@@ -1,10 +1,10 @@
 {
   "source": "https://oncourts.kerala.gov.in/dashboard",
-  "updated": "2026-12-27T07:38:19.412Z",
-  "filed": 2833,
+  "updated": "2026-12-28T08:39:56.949Z",
+  "filed": 2836,
   "timeToDisposalDays": 197,
   "hearingsToDisposal": 8,
   "hearingsHeldPct": 98,
   "advocates": 1107,
-  "litigants": 2548
+  "litigants": 2552
 }
